@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Apply saved theme before paint (defaults to dark) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("butterflystory-theme");
+        var theme = saved === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Primary SEO Meta Tags -->
+  <title>ButterflyStory.in — Cinematography &amp; Visual Storytelling Studio</title>
+  <meta
+    name="description"
+    content="ButterflyStory.in, founded by Rohit Chougule, is a cinematography and visual storytelling studio with 5+ years of experience across commercial films (Zomato, Lucious, luxury car brand ads), PM visits live coverage in Maharashtra, and luxury celebrity weddings."
+  />
+  <meta
+    name="keywords"
+    content="ButterflyStory, Rohit Chougule, cinematography India, commercial cinematographer, luxury car brand ad, Lucious, Zomato, luxury wedding filmmaker, VIP event coverage"
+  />
+  <meta name="author" content="Rohit Chougule — ButterflyStory.in" />
+  <meta name="theme-color" id="themeColorMeta" content="#0A0A0A" />
+  <link rel="canonical" href="https://butterflystory.in/" />
+
+  <!-- Open Graph / WhatsApp / Instagram Link Preview Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://butterflystory.in/" />
+  <meta property="og:site_name" content="ButterflyStory" />
+  <meta property="og:title" content="ButterflyStory.in — Everyone Has a Story" />
+  <meta
+    property="og:description"
+    content="Founded by Rohit Chougule. 5+ years crafting cinema-grade commercials for Zomato, Lucious &amp; luxury automotive brands, high-security VIP coverage, and celebrity family weddings."
+  />
+  <meta
+    property="og:image"
+    content="https://images.unsplash.com/photo-1783865353082-05d0aa225a5a?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+  />
+
+  <!-- Twitter / X Card Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ButterflyStory.in — Cinematography &amp; Visual Storytelling" />
+  <meta
+    name="twitter:description"
+    content="Commercial films, luxury automotive cinematography, celebrity weddings, and high-security VIP event coverage."
+  />
+  <meta
+    name="twitter:image"
+    content="https://images.unsplash.com/photo-1783865353082-05d0aa225a5a?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'%3E%3Cpath d='M24 22C19 13 8 11 7 19c-1 6 8 7 17 5z' fill='%2394233d' fill-opacity='.35' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 24c-7 2-14 6-12 11 2 4 9 0 12-6z' fill='%2394233d' fill-opacity='.25' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 22c5-9 16-11 17-3 1 6-8 7-17 5z' fill='%2394233d' fill-opacity='.35' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 24c7 2 14 6 12 11-2 4-9 0-12-6z' fill='%2394233d' fill-opacity='.25' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 17v15' stroke='%2394233d' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Cormorant Garamond + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "ButterflyStory.in",
+      "url": "https://butterflystory.in/",
+      "description": "Cinematography and visual storytelling studio based in Karad and Pune, specializing in commercial films, luxury automotive ads, high-security VIP events, and luxury celebrity weddings.",
+      "email": "bookings@butterflystory.in",
+      "telephone": "+918530787802",
+      "founder": {
+        "@type": "Person",
+        "name": "Rohit Chougule",
+        "jobTitle": "Founder & Lead Cinematographer"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Karad",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Karad" },
+        { "@type": "City", "name": "Pune" },
+        { "@type": "Country", "name": "India" }
+      ],
+      "sameAs": ["https://www.instagram.com/theebutterflystory/"]
+    }
+  </script>
+
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- 1. MINIMAL STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="ButterflyStory Home">
+        <span class="brand__text">
+          Butterfly<span class="brand__story">Stor<span class="brand__perch">y<svg class="brand__butterfly" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <g class="butterfly__wing-l">
+              <path d="M24 23 C19 11, 7 8, 6 18 C5 24, 14 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              <path d="M24 24 C16 25, 9 30, 12 36 C15 40, 21 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+              <path d="M21 21 C16 17, 11 16, 9 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+              <circle cx="12.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+            </g>
+            <g class="butterfly__wing-r">
+              <path d="M24 23 C29 11, 41 8, 42 18 C43 24, 34 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              <path d="M24 24 C32 25, 39 30, 36 36 C33 40, 27 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+              <path d="M27 21 C32 17, 37 16, 39 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+              <circle cx="35.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+            </g>
+            <path d="M24 18.5c.8 2 .9 6 0 13.5-.9-7.5-.8-11.5 0-13.5Z" fill="currentColor" stroke="currentColor" stroke-width="0.8" stroke-linejoin="round" />
+            <path d="M23.4 18.2c-1.4-3.4-3.2-5-5-5.6M24.6 18.2c1.4-3.4 3.2-5 5-5.6" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" />
+            <circle cx="18.1" cy="12.4" r="0.95" fill="currentColor" />
+            <circle cx="29.9" cy="12.4" r="0.95" fill="currentColor" />
+          </svg></span></span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="about.html">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <!-- Sleek Pill Dark / Light Toggle Switch -->
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Toggle dark and light mode"
+          title="Switch Dark / Light theme"
+        >
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+            </svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2.5v2M12 19.5v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2.5 12h2M19.5 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+        </button>
+
+        <a href="#contact" class="btn btn--outline btn--sm navbar__cta">Book a Shoot</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="about.html" class="mobile-link">About Us</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a
+        href="https://wa.me/918530787802?text=Hi%20ButterflyStory%2C%20I%27d%20like%20to%20discuss%20a%20shoot."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--accent"
+      >
+        Book via WhatsApp
+      </a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1783865353082-05d0aa225a5a?auto=format&amp;fit=crop&amp;w=1920&amp;q=85"
+          alt=""
+          class="hero__poster"
+          loading="eager"
+          fetchpriority="high"
+        />
+
+        <!-- Upload compressed looping MP4 to assets/hero-reel.mp4 and uncomment <video>
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1783865353082-05d0aa225a5a?auto=format&amp;fit=crop&amp;w=1920&amp;q=85"
+        >
+          <source src="assets/hero-reel.mp4" type="video/mp4" />
+        </video>
+        -->
+
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Director of Photography &amp; Visual Studio • Karad &amp; Pune</p>
+        <h1 class="hero__title reveal">
+          Everyone Has a <em>Story.</em>
+        </h1>
+        <p class="hero__subtitle reveal">
+          Five-plus years behind the lens crafting national commercials, luxury car brand ads,
+          high-security VIP protocol coverage, and intimate luxury celebrations—now unified under
+          <strong>ButterflyStory.in</strong>.
+        </p>
+
+        <div class="hero__ctas reveal">
+          <button type="button" class="btn btn--accent" id="watchShowreelBtn">
+            <span class="play-dot" aria-hidden="true"></span>
+            Watch Showreel
+          </button>
+
+          <a
+            href="https://wa.me/918530787802?text=Hello%20ButterflyStory%2C%20I%27d%20like%20to%20book%20a%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline"
+          >
+            Book a Consultation
+          </a>
+        </div>
+      </div>
+
+      <a href="#credits" class="scroll-cue" aria-label="Scroll to credits">
+        <span>Scroll</span>
+        <span class="scroll-cue__line"></span>
+      </a>
+    </section>
+
+    <!-- 3. TRUST & CREDITS BAR -->
+    <section class="credits-bar" id="credits" aria-label="Selected Work and Clients">
+      <div class="container">
+        <p class="credits-bar__label">Selected Experience &amp; Clients</p>
+        <ul class="credits-bar__list">
+          <li>Zomato</li>
+          <li class="sep" aria-hidden="true">•</li>
+          <li>Lucious</li>
+          <li class="sep" aria-hidden="true">•</li>
+          <li>Luxury Car Brand Ad</li>
+          <li class="sep" aria-hidden="true">•</li>
+          <li>PM Visits Live Coverage — Maharashtra</li>
+          <li class="sep" aria-hidden="true">•</li>
+          <li>Celebrity Family Weddings</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED WORK / SHOWREEL GRID -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Selected Reel</p>
+            <h2 class="section-title">Featured Work</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" role="tab" aria-selected="true" aria-controls="workGrid" tabindex="0">All</button>
+            <button type="button" class="filter-btn" id="filter-commercial" data-filter="commercial" role="tab" aria-selected="false" aria-controls="workGrid" tabindex="-1">Commercial</button>
+            <button type="button" class="filter-btn" id="filter-events" data-filter="events" role="tab" aria-selected="false" aria-controls="workGrid" tabindex="-1">Events &amp; VIP</button>
+            <button type="button" class="filter-btn" id="filter-weddings" data-filter="weddings" role="tab" aria-selected="false" aria-controls="workGrid" tabindex="-1">Weddings</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid" role="tabpanel" aria-labelledby="filter-all">
+          <!-- Card 1: Luxury Car Brand Ad -->
+          <article class="project-card reveal" data-category="commercial" data-project-id="luxury-auto-ad" tabindex="0" role="button" aria-label="Open Luxury Car Brand Ad details">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1772235204577-7edbe5f68d6c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Dark luxury car headlight and front grille commercial frame" loading="lazy" />
+              <span class="project-card__badge">Commercial</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>Luxury Car Brand Ad — Sculpted in Motion</h3>
+              <p>Cinematographer • Luxury Automotive Commercial Production</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Zomato -->
+          <article class="project-card reveal" data-category="commercial" data-project-id="zomato-brand" tabindex="0" role="button" aria-label="Open Zomato Brand Shoot details">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1740594967618-23cd757b9291?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Moody fine-dining gourmet culinary plating commercial frame" loading="lazy" />
+              <span class="project-card__badge">Commercial</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>Zomato — Taste in Every Frame</h3>
+              <p>Director of Photography • Brand Campaign Shoot</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Lucious -->
+          <article class="project-card reveal" data-category="commercial" data-project-id="lucious-brand" tabindex="0" role="button" aria-label="Open Lucious Brand Campaign details">
+            <div class="project-card__media">
+              <img src="assets/lucious-delivery.jpg" alt="Minimalist matte-charcoal fresh delivery box with herbs, garlic, chilies, and lemon on dark stone" loading="lazy" />
+              <span class="project-card__badge">Commercial</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>Lucious — Freshly Crafted Campaign</h3>
+              <p>Cinematographer • Fresh Chicken Delivery Brand Campaign</p>
+            </div>
+          </article>
+
+          <!-- Card 4: PM Visits Live Coverage — Maharashtra -->
+          <article class="project-card reveal" data-category="events" data-project-id="pm-maharashtra" tabindex="0" role="button" aria-label="Open PM Visits Live Coverage in Maharashtra details">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1785807047494-0832619a3018?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Large national stage production illuminated with dramatic spotlights" loading="lazy" />
+              <span class="project-card__badge">Events &amp; VIP</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>PM Visits — Live Coverage, Maharashtra</h3>
+              <p>Live Coverage • High-Security Protocol</p>
+            </div>
+          </article>
+
+          <!-- Card 5: Celebrity Family Wedding -->
+          <article class="project-card reveal" data-category="weddings" data-project-id="celebrity-wedding" tabindex="0" role="button" aria-label="Open Celebrity Family Wedding film details">
+            <div class="project-card__media">
+              <img src="assets/Blackandwhite3.jpg" alt="Indian bride and groom in traditional luxury wedding attire" loading="lazy" />
+              <span class="project-card__badge">Weddings</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>A Film-Star Family Union</h3>
+              <p>Lead Cinematographer • Private Celebrity Wedding</p>
+            </div>
+          </article>
+
+          <!-- Card 6: Live Stage & VIP Gala -->
+          <article class="project-card reveal" data-category="events" data-project-id="vip-gala" tabindex="0" role="button" aria-label="Open Private VIP &amp; Live Stage Showcase details">
+            <div class="project-card__media">
+              <img src="https://images.unsplash.com/photo-1761925098120-c33304cfa418?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="Stage performers lit by warm spotlights in a dark auditorium" loading="lazy" />
+              <span class="project-card__badge">Events &amp; VIP</span>
+              <span class="project-card__play" aria-hidden="true">View Reel &rarr;</span>
+            </div>
+            <div class="project-card__meta">
+              <h3>Live Stage &amp; Private VIP Gala</h3>
+              <p>Multi-Camera Unit • Live Event &amp; VIP Coverage</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT & EXPERIENCE TIMELINE -->
+    <section class="section section--surface" id="experience">
+      <div class="container about-grid">
+        <div class="about__story reveal">
+          <p class="eyebrow">The Craft &amp; Founder</p>
+          <h2 class="section-title">
+            Precision Under Pressure.<br /><em>Emotion in Every Frame.</em>
+          </h2>
+          <p class="lead-copy">
+            Founded by <strong>Rohit Chougule</strong> with a simple conviction: people and brands
+            who care deeply about their story deserve cinema-grade quality without compromise.
+          </p>
+          <p class="body-copy">
+            With over five years of industry experience spanning flagship commercial shoots for
+            <strong>Zomato</strong>, <strong>Lucious</strong>, and <strong>luxury car brand ads</strong>,
+            <strong>PM visits live coverage in Maharashtra</strong>, and intimate <strong>celebrity family weddings</strong>, Rohit launched
+            <strong>ButterflyStory.in</strong> to deliver attentive, customer-first storytelling.
+          </p>
+
+          <div class="about__actions">
+            <a href="about.html" class="btn btn--outline">Meet Rohit Chougule &rarr;</a>
+          </div>
+
+          <div class="about__visual">
+            <img
+              src="https://images.unsplash.com/photo-1556912300-3017f3de2aa6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+              alt="Cinematographer operating a cinema camera on a dimly lit set"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="timeline reveal" aria-label="Career Milestones">
+          <div class="timeline__item">
+            <span class="timeline__tag">Present</span>
+            <h3>Founder &amp; Lead Cinematographer — ButterflyStory.in</h3>
+            <p>
+              Independent studio led by Rohit Chougule—delivering cinema-grade commercials,
+              luxury weddings, and confidential VIP coverage with customer satisfaction first.
+            </p>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__tag">National Protocol</span>
+            <h3>PM Visits Live Coverage — Maharashtra</h3>
+            <p>
+              Executed live, single-take cinematography under strict SPG &amp; state security
+              clearances, capturing historic state moments with broadcast-ready reliability.
+            </p>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__tag">Commercial Flagships</span>
+            <h3>Zomato, Lucious &amp; Luxury Car Brand Ads</h3>
+            <p>
+              Crafted precision lighting, editorial brand storytelling, and dynamic vehicle
+              tracking shots built for high-impact commercial campaigns.
+            </p>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__tag">5+ Years Industry Craft</span>
+            <h3>Commercials, Action &amp; Live Productions</h3>
+            <p>
+              Built deep on-set discipline across diverse production environments—from brand films
+              and adventure visuals to celebrity family weddings and large-scale live events.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SERVICES SECTION -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">Studio Services</h2>
+          </div>
+          <p class="section-note">
+            Cinema camera packages, disciplined crew execution, and end-to-end color &amp; narrative finish.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-card__num">01</span>
+            <h3>Commercial &amp; Brand Films</h3>
+            <p>
+              Concept-to-cut visual storytelling for consumer brands, hospitality, and digital
+              campaigns—trusted across productions for names like Zomato and Lucious.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">02</span>
+            <h3>Automotive &amp; Product Cinematography</h3>
+            <p>
+              Sculpted reflections, motion-rig tracking, and controlled studio lighting engineered
+              for luxury car brand ads and flagship product launches.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">03</span>
+            <h3>Luxury Weddings &amp; Celebrity Events</h3>
+            <p>
+              Discreet, editorial-grade documentary films for film-star families and destination
+              weddings—prioritizing authentic emotion over staged clichés.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__num">04</span>
+            <h3>High-Security &amp; VIP Event Coverage</h3>
+            <p>
+              Protocol-trained camera teams experienced in multi-layer security environments,
+              delivering rapid, reliable coverage for dignitaries and private VIP summits.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT & BOOKING SECTION -->
+    <section class="section section--surface" id="contact">
+      <div class="container contact-grid">
+        <div class="contact__info reveal">
+          <p class="eyebrow">Inquiries &amp; Bookings</p>
+          <h2 class="section-title">
+            Let’s Frame Your <em>Next Story.</em>
+          </h2>
+          <p class="body-copy">
+            Available for commercial productions, automotive shoots, luxury weddings, and VIP
+            assignments across India and worldwide. Reach out directly to Rohit &amp; the studio
+            for availability, crew packages, and treatment decks.
+          </p>
+
+          <div class="contact__direct">
+            <a
+              href="https://wa.me/918530787802?text=Hi%20ButterflyStory%2C%20I%20would%20like%20to%20inquire%20about%20booking%20a%20shoot."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--accent btn--whatsapp"
+            >
+              Chat on WhatsApp
+            </a>
+
+            <div class="contact__links">
+              <a href="tel:+918530787802" class="contact-link">
+                <span class="contact-link__label">Direct Phone</span>
+                <span class="contact-link__value">+91 85307 87802</span>
+              </a>
+
+              <a href="mailto:bookings@butterflystory.in" class="contact-link">
+                <span class="contact-link__label">Studio Email</span>
+                <span class="contact-link__value">bookings@butterflystory.in</span>
+              </a>
+            </div>
+
+            <p class="contact__assurance">
+              Based in <strong>Karad &amp; Pune, Maharashtra</strong> • Typically replies within
+              <strong>24 hours</strong>. Written NDAs and strict confidentiality are available for
+              VIP and private celebrity productions. <a href="privacy.html">Privacy &amp; Confidentiality</a>
+            </p>
+          </div>
+        </div>
+
+        <form
+          class="booking-form reveal"
+          id="bookingForm"
+          action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+          method="POST"
+          novalidate
+        >
+          <input type="hidden" name="subject" value="New Shoot Inquiry — ButterflyStory.in" />
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Aarav Mehta" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contactInfo">Email or Phone *</label>
+              <input
+                type="text"
+                id="contactInfo"
+                name="contact"
+                placeholder="name@company.com / +91..."
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="shootType">Event / Shoot Type *</label>
+              <select id="shootType" name="shoot_type" required>
+                <option value="" disabled selected>Select a category</option>
+                <option value="Commercial & Brand Film">Commercial &amp; Brand Film</option>
+                <option value="Automotive & Product Cinematography">Automotive &amp; Product Cinematography</option>
+                <option value="Luxury Wedding / Celebrity Event">Luxury Wedding / Celebrity Event</option>
+                <option value="High-Security / VIP Event Coverage">High-Security / VIP Event Coverage</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="shootDate">Tentative Date</label>
+              <input type="date" id="shootDate" name="date" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Project Brief &amp; Location *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Share your location, shoot dates, deliverables, or brief vision..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--accent" id="submitBtn">Send Inquiry</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="brand" aria-label="ButterflyStory — Back to top">
+          <span class="brand__text">
+            Butterfly<span class="brand__story">Stor<span class="brand__perch">y<svg class="brand__butterfly brand__butterfly--footer" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <g class="butterfly__wing-l">
+                <path d="M24 23 C19 11, 7 8, 6 18 C5 24, 14 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                <path d="M24 24 C16 25, 9 30, 12 36 C15 40, 21 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+                <path d="M21 21 C16 17, 11 16, 9 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+                <circle cx="12.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+              </g>
+              <g class="butterfly__wing-r">
+                <path d="M24 23 C29 11, 41 8, 42 18 C43 24, 34 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                <path d="M24 24 C32 25, 39 30, 36 36 C33 40, 27 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+                <path d="M27 21 C32 17, 37 16, 39 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+                <circle cx="35.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+              </g>
+              <path d="M24 18.5c.8 2 .9 6 0 13.5-.9-7.5-.8-11.5 0-13.5Z" fill="currentColor" stroke="currentColor" stroke-width="0.8" stroke-linejoin="round" />
+              <path d="M23.4 18.2c-1.4-3.4-3.2-5-5-5.6M24.6 18.2c1.4-3.4 3.2-5 5-5.6" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" />
+              <circle cx="18.1" cy="12.4" r="0.95" fill="currentColor" />
+              <circle cx="29.9" cy="12.4" r="0.95" fill="currentColor" />
+            </svg></span></span>
+          </span>
+        </a>
+        <p>Karad &amp; Pune, Maharashtra • Cinematography &amp; Visual Storytelling</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="about.html">About Us</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://www.instagram.com/theebutterflystory/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="ButterflyStory on Instagram (@theebutterflystory)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <circle cx="12" cy="12" r="4.2" />
+            <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          <span>@theebutterflystory</span>
+        </a>
+        <a href="mailto:bookings@butterflystory.in">bookings@butterflystory.in</a>
+        <a href="tel:+918530787802">+91 85307 87802</a>
+      </div>
+
+      <p class="footer__copy">&copy; 2026 ButterflyStory.in. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal__video-wrap" id="modalVideoWrap"></div>
+      <div class="modal__body">
+        <div class="modal__header">
+          <span class="modal__category" id="modalCategory">Commercial</span>
+          <span class="modal__role" id="modalRole">Director of Photography</span>
+        </div>
+        <h3 class="modal__title" id="modalTitle">Project Title</h3>
+        <p class="modal__description" id="modalDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=10"></script>
+</body>
+</html>

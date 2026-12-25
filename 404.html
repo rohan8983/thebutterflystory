@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+
+  <!-- Apply saved theme before paint (defaults to dark) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("butterflystory-theme");
+        var theme = saved === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Page Not Found — ButterflyStory.in</title>
+  <meta name="description" content="The page you were looking for could not be found on ButterflyStory.in." />
+  <meta name="theme-color" id="themeColorMeta" content="#0A0A0A" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none'%3E%3Cpath d='M24 22C19 13 8 11 7 19c-1 6 8 7 17 5z' fill='%2394233d' fill-opacity='.35' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 24c-7 2-14 6-12 11 2 4 9 0 12-6z' fill='%2394233d' fill-opacity='.25' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 22c5-9 16-11 17-3 1 6-8 7-17 5z' fill='%2394233d' fill-opacity='.35' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 24c7 2 14 6 12 11-2 4-9 0-12-6z' fill='%2394233d' fill-opacity='.25' stroke='%2394233d' stroke-width='2'/%3E%3Cpath d='M24 17v15' stroke='%2394233d' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/styles.css?v=12" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="/" class="brand" aria-label="ButterflyStory Home">
+        <span class="brand__text">
+          Butterfly<span class="brand__story">Stor<span class="brand__perch">y<svg class="brand__butterfly" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <g class="butterfly__wing-l">
+              <path d="M24 23 C19 11, 7 8, 6 18 C5 24, 14 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              <path d="M24 24 C16 25, 9 30, 12 36 C15 40, 21 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+              <path d="M21 21 C16 17, 11 16, 9 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+              <circle cx="12.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+            </g>
+            <g class="butterfly__wing-r">
+              <path d="M24 23 C29 11, 41 8, 42 18 C43 24, 34 26, 24 24 Z" fill="currentColor" fill-opacity="0.28" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+              <path d="M24 24 C32 25, 39 30, 36 36 C33 40, 27 35, 24 29 Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+              <path d="M27 21 C32 17, 37 16, 39 19" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.55" stroke-linecap="round" />
+              <circle cx="35.5" cy="18" r="1.1" fill="currentColor" fill-opacity="0.45" />
+            </g>
+            <path d="M24 18.5c.8 2 .9 6 0 13.5-.9-7.5-.8-11.5 0-13.5Z" fill="currentColor" stroke="currentColor" stroke-width="0.8" stroke-linejoin="round" />
+            <path d="M23.4 18.2c-1.4-3.4-3.2-5-5-5.6M24.6 18.2c1.4-3.4 3.2-5 5-5.6" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" />
+            <circle cx="18.1" cy="12.4" r="0.95" fill="currentColor" />
+            <circle cx="29.9" cy="12.4" r="0.95" fill="currentColor" />
+          </svg></span></span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#work">Work</a>
+        <a href="/about.html">About Us</a>
+        <a href="/#services">Services</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Toggle dark and light mode"
+          title="Switch Dark / Light theme"
+        >
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+            </svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2.5v2M12 19.5v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2.5 12h2M19.5 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+        </button>
+
+        <a href="/#contact" class="btn btn--outline btn--sm navbar__cta">Book a Shoot</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="/#work" class="mobile-link">Work</a>
+      <a href="/about.html" class="mobile-link">About Us</a>
+      <a href="/#services" class="mobile-link">Services</a>
+      <a href="/#contact" class="mobile-link">Contact</a>
+      <a
+        href="https://wa.me/918530787802?text=Hi%20ButterflyStory%2C%20I%27d%20like%20to%20discuss%20a%20shoot."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--accent"
+      >
+        Book via WhatsApp
+      </a>
+    </nav>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <section class="error-page">
+      <div class="container error-page__inner">
+        <p class="eyebrow">404 • Missing Frame</p>
+        <h1 class="section-title error-page__title">
+          This Scene <em>Isn’t in the Cut.</em>
+        </h1>
+        <p class="body-copy error-page__copy">
+          The page you’re looking for may have moved or no longer exists. Head back to explore our
+          featured work or get in touch with the studio directly.
+        </p>
+        <div class="hero__ctas" style="justify-content: center;">
+          <a href="/" class="btn btn--accent">Back to Home</a>
+          <a href="/#work" class="btn btn--outline">Explore Featured Work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p>Karad &amp; Pune, Maharashtra • Cinematography &amp; Visual Storytelling</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="/">Home</a>
+        <a href="/about.html">About Us</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="tel:+918530787802">+91 85307 87802</a>
+      </div>
+
+      <p class="footer__copy">&copy; 2026 ButterflyStory.in. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=10"></script>
+</body>
+</html>
